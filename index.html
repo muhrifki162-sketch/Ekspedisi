@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ekspedisi buat Lia</title>
+<meta name="claude:search" content="Halaman cerita interaktif dari Rifki untuk Lia bertema pendakian. Pembaca melewati tiga pos lalu menjawab pertanyaan di puncak.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#14323a;--sky:#dcebea;--leaf:#2f6b57;--sun:#f2b84b;--paper:#fbfdfc;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--ink:#e3f0ee;--sky:#0f252c;--leaf:#8fd0b5;--paper:#18353d}}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e3f0ee;--sky:#0f252c;--leaf:#8fd0b5;--paper:#18353d}
+body{margin:0;background:var(--sky);color:var(--ink);font:17px/1.65 "Nunito Sans",sans-serif}
+main{max-width:34rem;margin:auto;padding:2rem 1.25rem}
+h1,h2{font-family:Fraunces,serif;line-height:1.2;font-weight:600}
+h1{font-size:2.3rem;margin:.5rem 0}
+svg{width:100%;display:block}
+section{display:none;background:var(--paper);border-radius:1.5rem 1.5rem .3rem .3rem;padding:1.5rem;margin-top:1rem}
+section.on{display:block}
+h2{margin-top:0;color:var(--leaf)}
+button{font:700 1rem "Nunito Sans",sans-serif;border:2px solid var(--sun);border-radius:2rem;padding:.7rem 1.3rem;margin:.4rem .4rem 0 0;background:var(--sun);color:#14323a;cursor:pointer}
+button.alt{background:transparent;color:var(--ink)}
+button:focus-visible,summary:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+.game button{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.book{writing-mode:vertical-rl;border-radius:.3rem;height:13rem;padding:1rem .7rem;vertical-align:bottom}
+.book.picked{transform:translateY(-.8rem);outline:4px solid var(--leaf)}
+.shake{animation:sh .35s}@keyframes sh{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.cloud{font-size:2rem;background:transparent}
+progress{width:100%;accent-color:var(--leaf)}
+.fall{position:fixed;top:-2rem;font-size:1.5rem;pointer-events:none;animation:fl 2.8s linear both}@keyframes fl{to{transform:translateY(110vh) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.shake,.fall{animation:none}.fall{display:none}}
+details{margin-top:1.5rem}summary{cursor:pointer;font-weight:700}
+</style>
+</head>
+<body>
+<main>
+<h1>Lia, ikut aku naik sebentar?</h1>
+<p>Lima pos aja, sekali duduk selesai. Nggak ada season 2 yang harus ditunggu.</p>
+<svg viewBox="0 0 320 130" role="img" aria-label="Gunung, danau, dan matahari">
+<circle id="sun" cx="160" cy="95" r="22" fill="#f2b84b" style="transition:transform .8s"/>
+<path d="M0 100L70 40L125 90L150 75L235 20L320 100Z" fill="#2f6b57"/>
+<rect y="100" width="320" height="30" fill="#4d8f9c"/>
+</svg>
+
+<section class="on">
+<h2>Pos 1: rak bukumu</h2>
+<p>Kamu suka historical fiction, dan favoritmu <i>Ronggeng Dukuh Paruk</i>. Sejak tahu itu, aku jadi pengin dengar kenapa cerita itu nempel buat kamu.</p>
+<p>Kalau kita lagi bikin cerita sendiri, aku pengin bab-babnya kita tulis bareng.</p>
+<button data-go>Lanjut ke pos 2</button>
+</section>
+
+<section>
+<h2>Pos 2: wacana dan cuaca</h2>
+<p>Rencana main kita masih jadi wacana terus, gara-gara musimnya lagi nggak bersahabat.</p>
+<p>Nggak apa-apa. Cuaca boleh bikin jadwalnya mundur, tapi niatku buat ketemu dan jalan bareng kamu tetap.</p>
+<button data-go>Lanjut ke pos 3</button>
+</section>
+
+<section>
+<h2>Pos 3: film sekali duduk</h2>
+<p>Kamu lebih suka film yang sekali duduk langsung selesai daripada yang berseri.</p>
+<p>Jadi aku nggak mau kasih kode bersambung. Di puncak, aku ngomong langsung aja.</p>
+<button data-go>Lanjut ke pos 4</button>
+</section>
+
+<section>
+<h2>Pos 4: dapur dadakan</h2>
+<p>Kamu suka masak. Aku pengin suatu hari masak bareng, mulai dari lewat video call dulu juga boleh.</p>
+<button data-go>Lanjut ke pos 5</button>
+</section>
+
+<section>
+<h2>Pos 5: peta tujuan</h2>
+<p>Ada tempat yang pengin kamu datengin bareng seseorang. Aku pengin daftar jadi orangnya.</p>
+<button data-go>Naik ke puncak</button>
+</section>
+
+<section>
+<h2>Puncak</h2>
+<p>Lia, aku nyaman banget ngobrol sama kamu. Aku tahu kita bakal LDR, dan aku mau usahain bareng.</p>
+<p><b>Kamu mau jadi pacarku?</b></p>
+<button data-a="Yeay! Kirim screenshot ini ke Rifki ya. Dia pasti lagi deg-degan.">Mau</button>
+<button class="alt" data-a="Boleh banget, santai aja. Kabari Rifki kapan pun kamu siap.">Aku pikirin dulu</button>
+<p id="out" aria-live="polite"></p>
+<p><a id="send" target="_blank" rel="noopener" hidden>Kirim jawaban lewat WhatsApp</a></p>
+<details><summary>Lihat laporan AMDAL (Analisis Mengenai Dampak Asmara LDR)</summary>
+<h3>1. Latar belakang</h3>
+<p>Berawal dari dating app, lalu pindah ke WA. Sejak itu peneliti (Rifki) rajin menyapa good morning, dan responden (Lia) selalu membalas. Kondisi ini dinilai perlu dikaji lebih serius.</p>
+<h3>2. Tujuan kajian</h3>
+<p>Mengetahui apakah dua orang yang terpisah jarak bisa tetap dekat, saling dukung, dan tumbuh bareng.</p>
+<h3>3. Rona awal</h3>
+<p>Peneliti sudah nyaman. Responden suka historical fiction, terutama <i>Ronggeng Dukuh Paruk</i>, dan lebih suka film yang sekali duduk selesai. Agenda main masih berupa wacana karena cuaca.</p>
+<h3>4. Perkiraan dampak positif</h3>
+<ul><li>Ada teman tukar cerita dan sudut pandang.</li><li>Rekomendasi buku dan film bertambah.</li><li>Hari yang capek jadi lebih ringan.</li><li>Ada alasan buat nabung tiket.</li></ul>
+<h3>5. Perkiraan risiko</h3>
+<ul><li>Kangen yang nggak bisa langsung diobati.</li><li>Salah paham gara-gara cuma baca teks.</li><li>Jadwal yang bentrok dan sinyal yang putus.</li></ul>
+<h3>6. Rencana mitigasi</h3>
+<ul><li>Kangen: call atau video call di waktu yang disepakati.</li><li>Salah paham: tanya dulu sebelum menyimpulkan, dan selesaikan lewat suara.</li><li>Sibuk: kabarin aja, tanpa harus lapor tiap menit.</li><li>Jarak: susun rencana ketemu yang realistis bareng.</li></ul>
+<h3>7. Rencana pemantauan</h3>
+<p>Evaluasi santai sebulan sekali: masih nyaman? Ada yang ganjel? Ada yang pengin dicoba? Dua-duanya boleh jujur.</p>
+<h3>8. Kesimpulan</h3>
+<p>Hubungan ini dinilai layak diperjuangkan, dengan satu syarat utama: persetujuan responden, tanpa paksaan dan tanpa tenggat waktu.</p></details>
+</section>
+</main>
+<script>
+const s=[...document.querySelectorAll('section')];let i=0;
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{s[i].classList.remove('on');s[++i].classList.add('on');document.getElementById('sun').style.transform='translateY('+(-14*i)+'px)';s[i].scrollIntoView({block:'nearest'})});
+document.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>document.getElementById('out').textContent=b.dataset.a);
+const el=(t,p,x,c)=>{const e=document.createElement(t);if(x)e.textContent=x;if(c)e.className=c;p.appendChild(e);return e};
+function game(n,hint){const next=s[n].querySelector('[data-go]');next.hidden=true;const box=document.createElement('div');box.className='game';s[n].insertBefore(box,next);el('p',box,hint).style.fontWeight=700;const row=el('div',box);const msg=el('p',box);msg.setAttribute('aria-live','polite');return{row,msg,win:t=>{msg.textContent=t;next.hidden=false}}}
+
+const a=game(0,'Ambil buku favoritmu dari rak:');
+['Bumi Manusia','Ronggeng Dukuh Paruk','Laut Bercerita'].forEach((t,k)=>{const b=el('button',a.row,t,'book');b.onclick=()=>{if(k===1){b.classList.add('picked');a.win('Betul! Lihat, aku inget kan?')}else{b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');a.msg.textContent='Bagus juga, tapi bukan itu favoritmu.'}}});
+
+const w=game(1,'Usir semua awan biar kita bisa main:');let left=6;
+for(let k=0;k<6;k++){const b=el('button',w.row,'🌧️','cloud');b.setAttribute('aria-label','Usir awan');b.onclick=()=>{b.textContent='☀️';b.disabled=true;if(!--left)w.win('Cerah! Wacananya boleh naik status jadi rencana.')}}
+
+const f=game(2,'Tahan tombol sampai filmnya tamat. Sekali duduk, nggak boleh dilepas!');
+const bar=el('progress',f.row);bar.max=100;bar.value=0;const h=el('button',f.row,'🎬 Tahan untuk nonton');let t,done=false;
+const scene=['Adegan 1: kenalan.','Adegan 2: pindah ke WA.','Adegan 3: good morning tiap hari.','Ending: ada di puncak.'];
+const start=()=>{if(done||t)return;t=setInterval(()=>{bar.value+=1;f.msg.textContent=scene[Math.min(3,Math.floor(bar.value/26))];if(bar.value>=100){done=true;clearInterval(t);f.win('Tamat. Tanpa season 2.')}},45)};
+const stop=()=>{clearInterval(t);t=null;if(!done){bar.value=0;f.msg.textContent='Yah, kepotong. Ulang dari awal ya.'}};
+h.onpointerdown=start;h.onpointerup=h.onpointerleave=h.onpointercancel=()=>{if(t)stop()};
+h.onkeydown=e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();start()}};h.onkeyup=()=>{if(t)stop()};h.oncontextmenu=e=>e.preventDefault();
+
+const c=game(3,'Mau masak apa nanti? Pilih satu:');
+['Mie instan spesial','Nasi goreng','Sate bandeng'].forEach(m=>{const b=el('button',c.row,m,'alt');b.onclick=()=>c.win(m+', siap. Menunya dicatat.')});
+
+const p=game(4,'Tandai dua tempat impianmu:');const got=new Set();
+['Ranu Kumbolo','Pantai Kuta','Wae Rebo','Malioboro'].forEach(n=>{const b=el('button',p.row,n,'alt');b.onclick=()=>{if(n==='Ranu Kumbolo'||n==='Wae Rebo'){b.textContent='\ud83d\udccd '+n;got.add(n);if(got.size===2)p.win('Dua-duanya ketemu. Masuk rencana ya.');else p.msg.textContent='Satu lagi!'}else p.msg.textContent='Itu boleh juga, tapi bukan yang kamu sebut.'}});
+
+document.querySelectorAll('[data-a]').forEach(b=>b.addEventListener('click',()=>{const a=document.getElementById('send');a.href='https://wa.me/?text='+encodeURIComponent('Rifki, aku udah sampai puncak. Jawabanku: '+b.textContent);a.hidden=false;document.getElementById('out').textContent='Kirim jawabanmu ke Rifki lewat tombol di bawah ya.'}));
+
+document.querySelector('[data-a]').addEventListener('click',()=>{for(let k=0;k<30;k++){const c=el('span',document.body,['💛','🌸','✨'][k%3],'fall');c.style.left=Math.random()*95+'vw';c.style.animationDelay=Math.random()+'s';setTimeout(()=>c.remove(),4000)}});
+</script>
+</body>
+</html>
